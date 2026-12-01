@@ -1,0 +1,133 @@
+.gallery {
+  position: relative;
+  width: 100%;
+  max-width: 650px;
+  margin: 32px auto 0;
+}
+
+.gallery__viewport {
+  position: relative;
+  overflow: hidden;
+  border-radius: 8px;
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-gallery);
+}
+
+.gallery__track {
+  display: flex;
+  transition: transform var(--transition-slide);
+}
+
+.gallery__image {
+  display: block;
+  flex: 0 0 100%;
+  width: 100%;
+  min-width: 0;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+}
+
+.gallery__arrow {
+  position: absolute;
+  top: 50%;
+  z-index: 2;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border: 1px solid var(--color-border);
+  border-radius: 50%;
+  background: rgba(var(--rgb-bg), 0.45);
+  backdrop-filter: blur(12px);
+  color: var(--color-text);
+  font-size: 16px;
+  cursor: pointer;
+  transition:
+    background var(--transition),
+    box-shadow var(--transition);
+}
+
+.gallery__arrow:hover {
+  background: rgba(var(--rgb-accent), 0.25);
+  box-shadow: 0 0 25px rgba(var(--rgb-accent), 0.2);
+}
+
+.gallery__arrow--prev {
+  left: 12px;
+}
+
+.gallery__arrow--next {
+  right: 12px;
+}
+
+.gallery__pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-top: 24px;
+}
+
+.gallery__dot {
+  width: 8px;
+  height: 8px;
+  border: none;
+  border-radius: 20px;
+  background: var(--color-border);
+  cursor: pointer;
+  transition:
+    width var(--transition),
+    background var(--transition),
+    box-shadow var(--transition);
+}
+
+.gallery__dot--active {
+  width: 28px;
+  background: var(--color-accent);
+  box-shadow: 0 0 15px rgba(var(--rgb-accent), 0.4);
+}
+
+.gallery__counter {
+  margin-top: 16px;
+  color: var(--color-text-muted);
+  font-size: 18px;
+  letter-spacing: 4px;
+}
+
+.main__text {
+  margin: 0 auto;
+}
+
+@media (min-width: 768px) {
+  .gallery {
+    margin-top: 48px;
+  }
+
+  .gallery__image {
+    aspect-ratio: 4 / 3;
+  }
+
+  .gallery__arrow {
+    width: 48px;
+    height: 48px;
+    font-size: 20px;
+  }
+
+  .gallery__arrow--prev {
+    left: 20px;
+  }
+
+  .gallery__arrow--next {
+    right: 20px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gallery__track,
+  .gallery__arrow,
+  .gallery__dot {
+    transition: none;
+  }
+}

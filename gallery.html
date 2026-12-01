@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Галерея Нуара</title>
+    <link rel="stylesheet" href="./styles/index.css" />
+    <link rel="stylesheet" href="./styles/pages/gallery.css" />
+  </head>
+  <body class="page">
+    <header class="header">
+      <nav class="header__nav">
+        <a class="header__link" href="index.html">Головна</a>
+        <a class="header__link" href="about.html">Про Нуара</a>
+        <a class="header__link" href="gallery.html">Галерея</a>
+      </nav>
+    </header>
+    <main class="main">
+      <h1 class="main__title">Фотогалерея</h1>
+      <p class="main__text">Моменти з життя маленького Нуара.</p>
+      <div class="gallery">
+        <div class="gallery__viewport">
+          <div class="gallery__track">
+            <img
+              class="gallery__image"
+              src="assets/images/noir1.jpg"
+              alt="Нуар"
+            />
+            <img
+              class="gallery__image"
+              src="assets/images/noir3.jpg"
+              alt="Нуар відпочиває"
+            />
+            <img
+              class="gallery__image"
+              src="assets/images/noir4.jpg"
+              alt="Нуар грається"
+            />
+          </div>
+          <button
+            class="gallery__arrow gallery__arrow--prev"
+            type="button"
+            aria-label="Попередня фотографія"
+          >
+            &#10094;
+          </button>
+          <button
+            class="gallery__arrow gallery__arrow--next"
+            type="button"
+            aria-label="Наступна фотографія"
+          >
+            &#10095;
+          </button>
+        </div>
+        <div class="gallery__pagination"></div>
+        <div class="gallery__counter"></div>
+      </div>
+    </main>
+    <footer class="footer">
+      <p class="footer__text">© 2026 Noir. Docker Lab 1.</p>
+    </footer>
+    <script src="gallery.js"></script>
+  </body>
+</html>
