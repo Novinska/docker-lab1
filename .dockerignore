@@ -5,3 +5,8 @@
 README.md
 Dockerfile
 .dockerignore
+nginx.conf
+
+backend/
+docker-compose.yml
+.env
